@@ -1,6 +1,6 @@
 package productsum;
 
-public class sumProduct {
+public class SumProduct {
 
 	public static double sumProduct(double[] numbs, int elementPosition, double sumTotal) {
 		
