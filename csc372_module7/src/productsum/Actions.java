@@ -21,7 +21,7 @@ public class Actions implements ActionListener{
 			numbs[2] = ((Number) window.number3Field.getValue()).doubleValue();
 			numbs[3] = ((Number) window.number4Field.getValue()).doubleValue();
 			numbs[4] = ((Number) window.number5Field.getValue()).doubleValue();
-			double result = ProductSum.sumProduct(numbs, 0, 1.0);	//why 1.0?
+			double result = sumProduct.sumProduct(numbs, 0, 1.0);	//why 1.0?
 			window.productSumTotalField.setText(String.valueOf(result));
 		}
 		else if (e.getSource() == window.exitButton) {
