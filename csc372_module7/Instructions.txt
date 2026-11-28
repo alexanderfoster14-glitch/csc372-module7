@@ -1,0 +1,15 @@
+Instructions
+
+Portfolio Milestone (35 Points)
+Make appropriate corrections to the code you submitted in Modules 5-6 for your Critical Thinking Assignments.
+	Corrections should reflect feedback from your instructor and improvements in execution, organization, and style.
+	Resubmit your programs from Modules 5-6 with all outlined corrections by the end of this week.
+
+If you earned full points for all your programs in Modules 5 and 6, choose one of them to rewrite with a different approach.
+	You may revise the logic, refactor the code by breaking it into separate methods, or
+	implement other improvements to enhance structure and readability.
+
+What to submit?
+Your improved source codes.
+Highlight the area you have improved.
+
