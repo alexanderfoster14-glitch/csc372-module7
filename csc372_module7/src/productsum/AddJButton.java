@@ -32,7 +32,7 @@ public class AddJButton {
 			int insetLeft,
 			int insetBottom,
 			int insetRight) {
-		jButton = new JButton("Calculate total product sum");
+		jButton = new JButton(buttonString);
 		Actions actions = new Actions(window);
 		jButton.addActionListener(actions);
 		gridBagConstraints.gridx = gridx;
