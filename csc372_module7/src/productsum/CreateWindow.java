@@ -3,8 +3,6 @@ package productsum;
 import java.awt.GridBagConstraints;
 import java.awt.GridBagLayout;
 import java.awt.Insets;
-import java.text.NumberFormat;
-
 import javax.swing.JButton;
 import javax.swing.JFormattedTextField;
 import javax.swing.JFrame;
@@ -153,4 +151,3 @@ public class CreateWindow extends JFrame {
 		setVisible(true);
 	}
 }
-

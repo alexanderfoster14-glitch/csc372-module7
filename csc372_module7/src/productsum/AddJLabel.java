@@ -2,9 +2,6 @@ package productsum;
 
 import java.awt.GridBagConstraints;
 import java.awt.Insets;
-import java.text.NumberFormat;
-
-import javax.swing.JFormattedTextField;
 import javax.swing.JLabel;
 import javax.swing.JPanel;
 
