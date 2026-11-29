@@ -2,7 +2,6 @@ package productsum;
 
 import java.awt.GridBagConstraints;
 import java.awt.GridBagLayout;
-import java.awt.Insets;
 import javax.swing.JButton;
 import javax.swing.JFormattedTextField;
 import javax.swing.JFrame;
@@ -28,16 +27,14 @@ public class CreateWindow extends JFrame {
 	private JLabel productSumTotalLabel;
 	
 	public CreateWindow() {
-		setSize(400, 600);						//Set the frame's width to 400 and height to 300 pixels
-		setTitle("Product Sum");				//Set the frame's title
+		setTitle("Product Sum");						//Set the frame's title
 		setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);	//Set program to exit when the frame is closed
-
+		
 		setLayout(new GridBagLayout());
-		GridBagConstraints layoutConst = new GridBagConstraints();
 		
 		//jPanel ---------------------------------------------
 		JPanel jPanel = new JPanel(new GridBagLayout());
-
+		
 		//jPanel layout --------------------------------------
 		GridBagConstraints panelConst = new GridBagConstraints();
 		panelConst.gridx = 0;
@@ -105,34 +102,30 @@ public class CreateWindow extends JFrame {
 				10, 1, 5, 1, GridBagConstraints.NONE,
 				10, 10, 10, 10);
 		
+		//CalcButton ----------------------------------------------------------
 		calcButton = AddJButton.jButton(calcButton, this, jPanel, panelConst,
 				"Calculate total product sum",
 				0, 6, 2, GridBagConstraints.NONE,
 				10, 10, 10, 10);
 		
-		//Product sum total -----------------------------------------------------------------
-		productSumTotalField = new JTextField(10);
-		productSumTotalLabel = new JLabel("Product sum Total:");
+		//Product Sum Total ---------------------------------------------------
+		productSumTotalLabel = AddJLabel.jLabel(number5Label, jPanel, panelConst,
+				"Product sum Total:",
+				0, 7, 1, GridBagConstraints.NONE,
+				10, 10, 10, 10);
 		
-		//Positioning for currentBlance ---------------------------------------------------
-		layoutConst.gridx = 0;
-		layoutConst.gridy = 7;
-		layoutConst.gridwidth = 1;
-		layoutConst.fill = GridBagConstraints.NONE;
-		jPanel.add(productSumTotalLabel, layoutConst);
-	
-		layoutConst.gridx = 1;
-		layoutConst.gridy = 7;
-		layoutConst.gridwidth = 1;
-		layoutConst.fill = GridBagConstraints.NONE;
-		jPanel.add(productSumTotalField, layoutConst);
+		productSumTotalField = AddJFormattedTextField.jFormattedTextField(number5Field, jPanel, panelConst,
+				"0",
+				10, 1, 7, 1, GridBagConstraints.NONE,
+				10, 10, 10, 10);
 		
+		//Exit Button ---------------------------------------------------------
 		exitButton = AddJButton.jButton(calcButton, this, jPanel, panelConst,
 				"Exit program",
 				0, 8, 2, GridBagConstraints.NONE,
 				10, 10, 10, 10);
-
-		pack();								//Auto size the program to fit everything
+		
+		pack();				//Auto size the program to fit everything
 		setVisible(true);
 	}
 }
