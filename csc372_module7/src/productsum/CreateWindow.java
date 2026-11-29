@@ -120,7 +120,7 @@ public class CreateWindow extends JFrame {
 				10, 10, 10, 10);
 		
 		//Exit Button ---------------------------------------------------------
-		exitButton = AddJButton.jButton(calcButton, this, jPanel, panelConst,
+		exitButton = AddJButton.jButton(exitButton, this, jPanel, panelConst,
 				"Exit program",
 				0, 8, 2, GridBagConstraints.NONE,
 				10, 10, 10, 10);
