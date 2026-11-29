@@ -40,5 +40,4 @@ public class AddJLabel {
 		
 		return numberXLabel;
 	}
-	
 }

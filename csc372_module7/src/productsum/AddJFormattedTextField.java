@@ -51,5 +51,4 @@ public class AddJFormattedTextField {
 		
 		return numberXField;
 	}
-	
 }
