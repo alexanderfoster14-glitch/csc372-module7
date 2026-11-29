@@ -105,18 +105,10 @@ public class CreateWindow extends JFrame {
 				10, 1, 5, 1, GridBagConstraints.NONE,
 				10, 10, 10, 10);
 		
-		//Button to calculate product sum -------------------------------------------------------
-		calcButton = new JButton("Calculate total product sum");
-		Actions actions = new Actions(this);
-		calcButton.addActionListener(actions);
-		
-		//Add button to panel ------------------------------------------------------------
-		layoutConst.gridx = 0;
-		layoutConst.gridy = 6;
-		layoutConst.gridwidth = 2;
-		layoutConst.fill = GridBagConstraints.NONE;
-		layoutConst.insets = new Insets(10,10,10,10);
-		jPanel.add(calcButton, layoutConst);
+		calcButton = AddJButton.jButton(calcButton, this, jPanel, panelConst,
+				"Calculate total product sum",
+				0, 6, 2, GridBagConstraints.NONE,
+				10, 10, 10, 10);
 		
 		//Product sum total -----------------------------------------------------------------
 		productSumTotalField = new JTextField(10);
@@ -134,18 +126,11 @@ public class CreateWindow extends JFrame {
 		layoutConst.gridwidth = 1;
 		layoutConst.fill = GridBagConstraints.NONE;
 		jPanel.add(productSumTotalField, layoutConst);
-
-		//Button to update account ------------------------------------------------------
-		exitButton = new JButton("Exit program");
-		exitButton.addActionListener(actions);
 		
-		//Add button to panel -----------------------------------------------------------
-		layoutConst.gridx = 0;
-		layoutConst.gridy = 8;
-		layoutConst.gridwidth = 2;
-		layoutConst.fill = GridBagConstraints.NONE;
-		layoutConst.insets = new Insets(10,10,10,10);
-		jPanel.add(exitButton, layoutConst);
+		exitButton = AddJButton.jButton(calcButton, this, jPanel, panelConst,
+				"Exit program",
+				0, 8, 2, GridBagConstraints.NONE,
+				10, 10, 10, 10);
 
 		pack();								//Auto size the program to fit everything
 		setVisible(true);
