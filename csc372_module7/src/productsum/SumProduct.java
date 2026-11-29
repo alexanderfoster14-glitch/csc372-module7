@@ -12,5 +12,4 @@ public class SumProduct {
 			return sumProduct(numbs, elementPosition + 1, sumTotal);
 		}
 	}
-
 }
