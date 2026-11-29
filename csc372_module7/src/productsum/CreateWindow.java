@@ -10,7 +10,6 @@ import javax.swing.JFormattedTextField;
 import javax.swing.JFrame;
 import javax.swing.JLabel;
 import javax.swing.JPanel;
-import javax.swing.JTextArea;
 import javax.swing.JTextField;
 
 public class CreateWindow extends JFrame {
@@ -22,6 +21,11 @@ public class CreateWindow extends JFrame {
 	JFormattedTextField number4Field;
 	JFormattedTextField number5Field;
 	JTextField productSumTotalField;
+	JLabel number1Label;
+	JLabel number2Label;
+	JLabel number3Label;
+	JLabel number4Label;
+	JLabel number5Label;
 	
 	private JLabel productSumTotalLabel;
 	
@@ -43,125 +47,65 @@ public class CreateWindow extends JFrame {
 		add(jPanel, panelConst);
 		
 		//Instructions -----------------------------------------
-		JTextArea outputArea = new JTextArea();
-		outputArea.setText("Instructions: Enter 5 numbers into fields below.");
-		outputArea.setEditable(false);
-		layoutConst.gridx = 0;
-		layoutConst.gridy = 0;
-		layoutConst.gridwidth = 2;
-		layoutConst.fill = GridBagConstraints.HORIZONTAL;
-		layoutConst.insets = new Insets(10,10,10,10);
-		jPanel.add(outputArea, layoutConst);
-
+		AddJTextArea.jTextArea(jPanel, panelConst,
+				"Instructions: Enter 5 numbers into fields below.",
+				0, 0, 2, GridBagConstraints.HORIZONTAL,
+				10, 10, 10, 10);
+		
 		//Number 1 -----------------------------------------------------------
-		number1Field = new JFormattedTextField(NumberFormat.getNumberInstance());	//Create a field for the starting balance
-		number1Field.setColumns(10);
-		JLabel number1Label = new JLabel("Number 1:");
+		AddJLabel.jLabel(number1Label, jPanel, panelConst,
+				"Number 1:",
+				0, 1, 1, GridBagConstraints.NONE,
+				10, 10, 10, 10);
 		
-		//Positioning for number 1 -------------------------------------------
-		layoutConst.gridx = 0;
-		layoutConst.gridy = 1;
-		layoutConst.gridwidth = 1;
-		layoutConst.fill = GridBagConstraints.NONE;
-		layoutConst.insets = new Insets(10,10,10,10);
-		jPanel.add(number1Label, layoutConst);
-	
-		layoutConst.gridx = 1;
-		layoutConst.gridy = 1;
-		layoutConst.gridwidth = 1;
-		layoutConst.fill = GridBagConstraints.NONE;
-		layoutConst.insets = new Insets(10,10,10,10);
-		jPanel.add(number1Field, layoutConst);	//Add a field for startingBlanceField to the JFrame
+		AddJFormattedTextField.jFormattedTextField(number1Field, jPanel, panelConst,
+				"0",
+				10, 1, 1, 1, GridBagConstraints.NONE,
+				10, 10, 10, 10);
 		
-		number1Field.setText("0");
-
 		//Number 2 -----------------------------------------------------------
-		number2Field = new JFormattedTextField(NumberFormat.getNumberInstance());	//Create a field for the starting balance
-		number2Field.setColumns(10);
-		JLabel number2Label = new JLabel("Number 2:");
+		AddJLabel.jLabel(number2Label, jPanel, panelConst,
+				"Number 2:",
+				0, 2, 1, GridBagConstraints.NONE,
+				10, 10, 10, 10);
 		
-		//Positioning for number 2 -------------------------------------------
-		layoutConst.gridx = 0;
-		layoutConst.gridy = 2;
-		layoutConst.gridwidth = 1;
-		layoutConst.fill = GridBagConstraints.NONE;
-		layoutConst.insets = new Insets(10,10,10,10);
-		jPanel.add(number2Label, layoutConst);
-	
-		layoutConst.gridx = 1;
-		layoutConst.gridy = 2;
-		layoutConst.gridwidth = 1;
-		layoutConst.fill = GridBagConstraints.NONE;
-		layoutConst.insets = new Insets(10,10,10,10);
-		jPanel.add(number2Field, layoutConst);	//Add a field for startingBlanceField to the JFrame
-		
-		number2Field.setText("0");
+		AddJFormattedTextField.jFormattedTextField(number2Field, jPanel, panelConst,
+				"0",
+				10, 1, 2, 1, GridBagConstraints.NONE,
+				10, 10, 10, 10);
 		
 		//Number 3 -----------------------------------------------------------
-		number3Field = new JFormattedTextField(NumberFormat.getNumberInstance());	//Create a field for the starting balance
-		number3Field.setColumns(10);
-		JLabel number3Label = new JLabel("Number 3:");
+		AddJLabel.jLabel(number3Label, jPanel, panelConst,
+				"Number 3:",
+				0, 3, 1, GridBagConstraints.NONE,
+				10, 10, 10, 10);
 		
-		//Positioning for number 3 -------------------------------------------
-		layoutConst.gridx = 0;
-		layoutConst.gridy = 3;
-		layoutConst.gridwidth = 1;
-		layoutConst.fill = GridBagConstraints.NONE;
-		layoutConst.insets = new Insets(10,10,10,10);
-		jPanel.add(number3Label, layoutConst);
-	
-		layoutConst.gridx = 1;
-		layoutConst.gridy = 3;
-		layoutConst.gridwidth = 1;
-		layoutConst.fill = GridBagConstraints.NONE;
-		layoutConst.insets = new Insets(10,10,10,10);
-		jPanel.add(number3Field, layoutConst);	//Add a field for startingBlanceField to the JFrame
-		
-		number3Field.setText("0");
+		AddJFormattedTextField.jFormattedTextField(number3Field, jPanel, panelConst,
+				"0",
+				10, 1, 3, 1, GridBagConstraints.NONE,
+				10, 10, 10, 10);
 		
 		//Number 4 -----------------------------------------------------------
-		number4Field = new JFormattedTextField(NumberFormat.getNumberInstance());	//Create a field for the starting balance
-		number4Field.setColumns(10);
-		JLabel number4Label = new JLabel("Number 4:");
+		AddJLabel.jLabel(number4Label, jPanel, panelConst,
+				"Number 4:",
+				0, 4, 1, GridBagConstraints.NONE,
+				10, 10, 10, 10);
 		
-		//Positioning for number 4 -------------------------------------------
-		layoutConst.gridx = 0;
-		layoutConst.gridy = 4;
-		layoutConst.gridwidth = 1;
-		layoutConst.fill = GridBagConstraints.NONE;
-		layoutConst.insets = new Insets(10,10,10,10);
-		jPanel.add(number4Label, layoutConst);
-	
-		layoutConst.gridx = 1;
-		layoutConst.gridy = 4;
-		layoutConst.gridwidth = 1;
-		layoutConst.fill = GridBagConstraints.NONE;
-		layoutConst.insets = new Insets(10,10,10,10);
-		jPanel.add(number4Field, layoutConst);	//Add a field for startingBlanceField to the JFrame
-		
-		number4Field.setText("0");
+		AddJFormattedTextField.jFormattedTextField(number4Field, jPanel, panelConst,
+				"0",
+				10, 1, 4, 1, GridBagConstraints.NONE,
+				10, 10, 10, 10);
 		
 		//Number 5 -----------------------------------------------------------
-		number5Field = new JFormattedTextField(NumberFormat.getNumberInstance());	//Create a field for the starting balance
-		number5Field.setColumns(10);
-		JLabel number5Label = new JLabel("Number 5:");
+		AddJLabel.jLabel(number5Label, jPanel, panelConst,
+				"Number 5:",
+				0, 5, 1, GridBagConstraints.NONE,
+				10, 10, 10, 10);
 		
-		//Positioning for number 5 -------------------------------------------
-		layoutConst.gridx = 0;
-		layoutConst.gridy = 5;
-		layoutConst.gridwidth = 1;
-		layoutConst.fill = GridBagConstraints.NONE;
-		layoutConst.insets = new Insets(10,10,10,10);
-		jPanel.add(number5Label, layoutConst);
-	
-		layoutConst.gridx = 1;
-		layoutConst.gridy = 5;
-		layoutConst.gridwidth = 1;
-		layoutConst.fill = GridBagConstraints.NONE;
-		layoutConst.insets = new Insets(10,10,10,10);
-		jPanel.add(number5Field, layoutConst);	//Add a field for startingBlanceField to the JFrame
-		
-		number5Field.setText("0");
+		AddJFormattedTextField.jFormattedTextField(number5Field, jPanel, panelConst,
+				"0",
+				10, 1, 5, 1, GridBagConstraints.NONE,
+				10, 10, 10, 10);
 		
 		//Button to calculate product sum -------------------------------------------------------
 		calcButton = new JButton("Calculate total product sum");
@@ -179,7 +123,7 @@ public class CreateWindow extends JFrame {
 		//Product sum total -----------------------------------------------------------------
 		productSumTotalField = new JTextField(10);
 		productSumTotalLabel = new JLabel("Product sum Total:");
-	
+		
 		//Positioning for currentBlance ---------------------------------------------------
 		layoutConst.gridx = 0;
 		layoutConst.gridy = 7;
