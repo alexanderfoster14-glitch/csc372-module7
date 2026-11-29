@@ -16,7 +16,7 @@ public class AddJLabel {
 	 *	Fill constraint
 	 *	Insets
 	 */
-	public static void jLabel (
+	public static JLabel jLabel (
 			JLabel numberXLabel,
 			JPanel jPanel,
 			GridBagConstraints gridBagConstraints,
@@ -37,6 +37,8 @@ public class AddJLabel {
 		gridBagConstraints.fill = fill;
 		gridBagConstraints.insets = new Insets(insetTop, insetLeft, insetBottom, insetRight);
 		jPanel.add(numberXLabel, gridBagConstraints);
+		
+		return numberXLabel;
 	}
 	
 }

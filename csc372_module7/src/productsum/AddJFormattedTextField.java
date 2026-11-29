@@ -24,7 +24,7 @@ public class AddJFormattedTextField {
 	 *	Fill constraint
 	 *	Insets
 	 */
-	public static void jFormattedTextField (
+	public static JFormattedTextField jFormattedTextField (
 			JFormattedTextField numberXField,
 			JPanel jPanel,
 			GridBagConstraints gridBagConstraints,
@@ -48,6 +48,8 @@ public class AddJFormattedTextField {
 		gridBagConstraints.fill = fill;
 		gridBagConstraints.insets = new Insets(insetTop, insetLeft, insetBottom, insetRight);
 		jPanel.add(numberXField, gridBagConstraints);
+		
+		return numberXField;
 	}
 	
 }

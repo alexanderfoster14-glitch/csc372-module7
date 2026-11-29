@@ -51,56 +51,56 @@ public class CreateWindow extends JFrame {
 				10, 10, 10, 10);
 		
 		//Number 1 -----------------------------------------------------------
-		AddJLabel.jLabel(number1Label, jPanel, panelConst,
+		number1Label = AddJLabel.jLabel(number1Label, jPanel, panelConst,
 				"Number 1:",
 				0, 1, 1, GridBagConstraints.NONE,
 				10, 10, 10, 10);
 		
-		AddJFormattedTextField.jFormattedTextField(number1Field, jPanel, panelConst,
+		number1Field = AddJFormattedTextField.jFormattedTextField(number1Field, jPanel, panelConst,
 				"0",
 				10, 1, 1, 1, GridBagConstraints.NONE,
 				10, 10, 10, 10);
 		
 		//Number 2 -----------------------------------------------------------
-		AddJLabel.jLabel(number2Label, jPanel, panelConst,
+		number2Label = AddJLabel.jLabel(number2Label, jPanel, panelConst,
 				"Number 2:",
 				0, 2, 1, GridBagConstraints.NONE,
 				10, 10, 10, 10);
 		
-		AddJFormattedTextField.jFormattedTextField(number2Field, jPanel, panelConst,
+		number2Field = AddJFormattedTextField.jFormattedTextField(number2Field, jPanel, panelConst,
 				"0",
 				10, 1, 2, 1, GridBagConstraints.NONE,
 				10, 10, 10, 10);
 		
 		//Number 3 -----------------------------------------------------------
-		AddJLabel.jLabel(number3Label, jPanel, panelConst,
+		number3Label = AddJLabel.jLabel(number3Label, jPanel, panelConst,
 				"Number 3:",
 				0, 3, 1, GridBagConstraints.NONE,
 				10, 10, 10, 10);
 		
-		AddJFormattedTextField.jFormattedTextField(number3Field, jPanel, panelConst,
+		number3Field = AddJFormattedTextField.jFormattedTextField(number3Field, jPanel, panelConst,
 				"0",
 				10, 1, 3, 1, GridBagConstraints.NONE,
 				10, 10, 10, 10);
 		
 		//Number 4 -----------------------------------------------------------
-		AddJLabel.jLabel(number4Label, jPanel, panelConst,
+		number4Label = AddJLabel.jLabel(number4Label, jPanel, panelConst,
 				"Number 4:",
 				0, 4, 1, GridBagConstraints.NONE,
 				10, 10, 10, 10);
 		
-		AddJFormattedTextField.jFormattedTextField(number4Field, jPanel, panelConst,
+		number4Field = AddJFormattedTextField.jFormattedTextField(number4Field, jPanel, panelConst,
 				"0",
 				10, 1, 4, 1, GridBagConstraints.NONE,
 				10, 10, 10, 10);
 		
 		//Number 5 -----------------------------------------------------------
-		AddJLabel.jLabel(number5Label, jPanel, panelConst,
+		number5Label = AddJLabel.jLabel(number5Label, jPanel, panelConst,
 				"Number 5:",
 				0, 5, 1, GridBagConstraints.NONE,
 				10, 10, 10, 10);
 		
-		AddJFormattedTextField.jFormattedTextField(number5Field, jPanel, panelConst,
+		number5Field = AddJFormattedTextField.jFormattedTextField(number5Field, jPanel, panelConst,
 				"0",
 				10, 1, 5, 1, GridBagConstraints.NONE,
 				10, 10, 10, 10);
